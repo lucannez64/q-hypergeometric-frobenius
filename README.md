@@ -1,5 +1,7 @@
 # Cyclotomic Limits and Integral $q$-Frobenius for Hypergeometric Systems with Complementary Parameters
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25254661.svg)](https://doi.org/10.5281/zenodo.25254661)
+
 Companion repository for the paper **Cyclotomic Limits and Integral $q$-Frobenius for Hypergeometric Systems with Complementary Parameters** by Lucas Duchet-Annez ([ORCID 0009-0000-3038-308X](https://orcid.org/0009-0000-3038-308X)).
 
 ## Contents
