@@ -1,0 +1,10 @@
+.lake/
+*.aux
+*.log
+*.toc
+*.out
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+missfont.log

@@ -1,0 +1,79 @@
+\subsection{Arbitrary denominators and the forced Frobenius permutation}
+\label{sec:orbits}
+
+The four denominators in Table~\ref{tab:four-families} are exactly those for which every good prime preserves the unordered parameter pair. Indeed, factoring positive representatives shows that the good primes generate the unit group modulo $D$. It consists of the classes $\pm1$ precisely when $\varphi(D)\le2$, giving $2,3,4,6$ by the totient formula.
+
+Fix $D\ge2$ and let $H=(\Z/D\Z)^\times/\{\pm1\}$. For $h\in H$ take either representative $0<h<D$ and use the parameters $h/D,1-h/D$. In \eqref{eq:An-Bn} replace the two numerator exponents by
+\[
+ D(j-1)+h,\qquad Dj-h
+\]
+both in the product and in the logarithmic sum. Write $F_h,G_h,Q_h,N_h$ for the resulting series and matrices, suppressing $D$. Write $f_h,g_h,J_h$ for their classical period data. All these expressions are unchanged on replacing $h$ by $D-h$. For $(m,D)=1$ put $\pi_m h=m^{-1}h$ in $H$.
+
+\begin{theorem}[Orbit integrality and rigidity]\label{thm:orbit}
+Let $\xi$ have order $m>1$ prime to $D$, put $\om=\xi^D$, and let $R_{m,h}$ be the first $m$ terms of $F_h$ evaluated at $\xi$. As $s=r\xi$ with $r\uparrow1$, locally uniformly on $|x|<1$,
+\[
+ N_h(s,x)D_m\longrightarrow
+ \begin{pmatrix} R_{m,h}(\xi,x)\\ \delta_\om R_{m,h}(\xi,x)\end{pmatrix}
+ \bigl(f_{\pi_m h}(x^m),g_{\pi_m h}(x^m)\bigr).
+\]
+For any prime $p\nmid D$ and $h,b\in H$, put $s=(1+u)^{1/D}$. Then $F_h$ is a unit in $\Z_p[[u,x]]$ and
+\[
+ Q_h(s,x)-\frac{Q_b(s^p,x^p)}{[p]_q}\in\Z_p[[u,x]]
+ \quad\Longleftrightarrow\quad b=\pi_p h .
+\]
+For each orbit $O$ of $\pi_p$, the blocks
+\[
+ N_h(s,x)K_p(q,c_h)N_{\pi_p h}(s^p,x^p)^{-1},
+ \qquad h\in O,\quad c_h\in\Z_p[[u]],
+\]
+in row $h$, column $\pi_p h$, define an integral horizontal Frobenius of rank $2|O|$. All other blocks are zero. The same construction on $H$ works for each good prime separately.
+\end{theorem}
+
+\begin{proof}
+\proofstep{Step 1 (The transformed radial limit)}
+For a primitive $m$-th root $\xi$ with $m>1$ and $(m,D)=1$, take $1\le t<D$ with $mt\equiv h\bmod D$. In each complete block $i$ the two numerator multiples of $m$ are
+\[
+ ((i-1)D+t)m,\qquad ((i-1)D+D-t)m.
+\]
+Indeed the exponents in each progression occupy the interval $((i-1)Dm,iDm)$ and have prescribed residues modulo $D$. The other phases cancel in the limit because each progression runs through every residue modulo $m$. The two surviving ratios give the parameters $t/D,1-t/D$ in both the product and the harmonic sum.
+
+The final incomplete block has no vanishing denominator. Any extra zero in its numerator annihilates its contribution even to $d_mG_h$, since the scaled logarithmic sum stays bounded. Thus
+\[
+ (F_h,d_mG_h)\longrightarrow R_{m,h}(\xi,x)
+       \bigl(f_{\pi_m h}(x^m),g_{\pi_m h}(x^m)\bigr).
+\]
+The bounds in Step~4 of Theorem~\ref{thm:block-factorization} apply unchanged. Each matched pair of nonzero phases lies in the same exponent interval, and both zero-phase exponents are below $iDm$. This proves local uniform convergence as well as coefficientwise regularity. The second row follows from $[km+\ell]_\om=[\ell]_\om$ and $d_m\sigma_q F_h\to0$. Since $R_{m,h}(\xi,0)=1$, formal division gives
+\[
+ d_m Q_h\longrightarrow J_{\pi_m h}(x^m).
+\]
+
+\proofstep{Step 2 (Cancellation and necessity)}
+Each coefficient of the proposed difference lies in $S_{\mathrm{cyc}}$ by the same finite product argument as in Theorem~\ref{thm:cyclotomic-integrality}. It is regular at $s=1$ by cancellation of the factors $1-s$ in \eqref{eq:An-Bn}. For $m=p^k$, $k\ge1$, multiplication by $d_m$ gives the limit
+\[
+ J_{\pi_m h}(x^m)-J_{\pi_{m/p} b}(x^m),
+\]
+since $d_m/d_p=[m/p]_{q^p}$, with the classical limit when $k=1$. If $b=\pi_p h$ the two terms agree. The zero of $d_m$ is simple, so the difference is regular. Lemma~\ref{lem:cyc-integrality} now proves integrality, and applies directly to $F_h$ as well.
+
+Conversely, integrality forces this limit to vanish already at $m=p$. Comparing the coefficient of $x^p$ gives equality of $1-2z(1-z)$ at the two transformed parameters by \eqref{eq:kappa-D}. Equal values imply equal parameters up to $z\mapsto1-z$. This is precisely $b=\pi_p h$.
+
+\proofstep{Step 3 (Assembly)}
+The recurrences defining $N_h$ use only the two numerator factors and their product $s^h s^{D-h}=q$. Consequently \eqref{eq:transport-matrix} holds with $s,s^{D-1}$ in the numerator data replaced by $s^h,s^{D-h}$, and the determinant is unchanged. The factorization $N_h=V_h U(Q_h)$ gives integral invertible $V_h$ as in Theorem~\ref{thm:cyclotomic-integrality}. Between these frames the block is
+\[
+ \begin{pmatrix}
+ 1 & d_p(Q_h-Q_{\pi_p h}(s^p,x^p)/d_p+c_h)\\
+ 0 & d_p
+ \end{pmatrix}.
+\]
+It is integral and invertible after inverting $d_p$. Horizontality follows from $U(q-1)K_p=K_p U(q^p-1)$ and the two fundamental matrix equations. The permutation places exactly one block in each row and column.
+\end{proof}
+
+For a fixed $p$, the orbit lengths are unbounded as $D$ varies. Given $n$, take $D=p^{n+1}+1$. For $1\le i\le n$, neither $p^i-1$ nor $p^i+1$ is divisible by $D$. The resulting systems have unbounded rank by permutation of rank-two factors. We make no irreducibility or simultaneous commutation claim.
+
+\begin{example}[The first nontrivial orbit]
+For $D=5$ and $p=3$, the classes $1,2$ are exchanged. Already at $q=1$ one finds
+\[
+ [x^3]\bigl(J_1(x)-J_1(x^3)/3\bigr)=-2308/46875,\qquad
+ [x^3]\bigl(J_1(x)-J_2(x^3)/3\bigr)=64/15625 .
+\]
+Only the second value belongs to $\Z_3$. The theorem explains this difference at every order in both variables.
+\end{example}

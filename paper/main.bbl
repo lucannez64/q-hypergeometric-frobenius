@@ -1,0 +1,129 @@
+\providecommand{\bysame}{\leavevmode\hbox to3em{\hrulefill}\thinspace}
+\providecommand{\MR}{\relax\ifhmode\unskip\space\fi MR }
+% \MRhref is called by the amsart/book/proc definition of \MR.
+\providecommand{\MRhref}[2]{%
+  \href{http://www.ams.org/mathscinet-getitem?mr=#1}{#2}
+}
+\providecommand{\href}[2]{#2}
+\begin{thebibliography}{ALBRCS26}
+
+\bibitem[AH26]{AsakuraHagihara2026}
+Masanori Asakura and Kei Hagihara, \emph{Frobenius structure on hypergeometric
+  equations, $p$-adic polygamma values and $p$-adic $l$-values}, Tunisian
+  Journal of Mathematics \textbf{8} (2026), no.~3, 453--496, arXiv:2307.08940.
+
+\bibitem[ALBRCS26]{ALRCS2026}
+Johannes Ansch{\"u}tz, Arthur-C{\'e}sar Le~Bras, Juan~Esteban
+  Rodr{\'i}guez~Camargo, and Peter Scholze, \emph{Rational analytic
+  prismatization}, 2026.
+
+\bibitem[AM24]{AMTate}
+Masanori Asakura and Kazuaki Miyatani, \emph{Milnor {$K$}-theory,
+  {$F$}-isocrystals and syntomic regulators}, Journal of the Institute of
+  Mathematics of Jussieu \textbf{23} (2024), no.~3, 1357--1415,
+  arXiv:2007.14255.
+
+\bibitem[BC09]{BrinonConrad2009}
+Olivier Brinon and Brian Conrad, \emph{{CMI} summer school notes on $p$-adic
+  {H}odge theory}, Clay Mathematics Institute Summer School notes, 2009.
+
+\bibitem[BS22]{BhattScholze2022}
+Bhargav Bhatt and Peter Scholze, \emph{Prisms and prismatic cohomology}, Annals
+  of Mathematics (2) \textbf{196} (2022), no.~3, 1135--1275, arXiv:1905.08229.
+
+\bibitem[DLM]{DLMF}
+\emph{{NIST} digital library of mathematical functions},
+  \url{https://dlmf.nist.gov/}, F.~W.~J. Olver et al., eds., Sections 15.8 and
+  19.5.
+
+\bibitem[DV02]{DiVizio2002}
+Lucia Di~Vizio, \emph{Arithmetic theory of $q$-difference equations. the
+  $q$-analogue of {G}rothendieck--{K}atz's conjecture on $p$-curvatures},
+  Inventiones Mathematicae \textbf{150} (2002), no.~3, 517--578.
+
+\bibitem[DV04]{DiVizio2004}
+\bysame, \emph{Introduction to $p$-adic $q$-difference equations (weak
+  {F}robenius structure and transfer theorems)}, Geometric Aspects of {D}work
+  Theory, Vol.~{I}, Walter de Gruyter, Berlin, 2004, pp.~615--675.
+
+\bibitem[Dwo69]{Dwork1969}
+Bernard Dwork, \emph{$p$-adic cycles}, Publications Math{\'e}matiques de
+  l'IH{\'E}S \textbf{37} (1969), 27--115.
+
+\bibitem[FF18]{FarguesFontaine2018}
+Laurent Fargues and Jean-Marc Fontaine, \emph{Courbes et fibr{\'e}s vectoriels
+  en th{\'e}orie de {H}odge $p$-adique}, Ast{\'e}risque, vol. 406,
+  Soci{\'e}t{\'e} Math{\'e}matique de France, Paris, 2018.
+
+\bibitem[GR04]{GasperRahman2004}
+George Gasper and Mizan Rahman, \emph{Basic hypergeometric series}, 2nd ed.,
+  Encyclopedia of Mathematics and its Applications, vol.~96, Cambridge
+  University Press, Cambridge, 2004.
+
+\bibitem[GSWZ24]{GSWZ2024}
+Stavros Garoufalidis, Peter Scholze, Campbell Wheeler, and Don Zagier,
+  \emph{The {H}abiro ring of a number field}, 2024.
+
+\bibitem[GZ19]{GuoZudilin2019}
+Victor J.~W. Guo and Wadim Zudilin, \emph{A $q$-microscope for
+  supercongruences}, Advances in Mathematics \textbf{346} (2019), 329--358,
+  arXiv:1803.01830.
+
+\bibitem[Ked22]{Kedlaya2022}
+Kiran~S. Kedlaya, \emph{Frobenius structures on hypergeometric equations},
+  Arithmetic, Geometry, Cryptography, and Coding Theory 2021, Contemporary
+  Mathematics, vol. 779, American Mathematical Society, Providence, RI, 2022,
+  arXiv:1912.13073, pp.~133--158.
+
+\bibitem[KR10]{KrattenthalerRivoal2010}
+Christian Krattenthaler and Tanguy Rivoal, \emph{On the integrality of the
+  {T}aylor coefficients of mirror maps}, Duke Mathematical Journal \textbf{151}
+  (2010), no.~2, 175--218.
+
+\bibitem[LY96]{LianYau}
+Bong~H. Lian and Shing-Tung Yau, \emph{Arithmetic properties of mirror map and
+  quantum coupling}, Communications in Mathematical Physics \textbf{176}
+  (1996), no.~1, 163--191, arXiv:hep-th/9411234.
+
+\bibitem[Poo17]{Poonen}
+Bjorn Poonen, \emph{Rational points on varieties}, Graduate Studies in
+  Mathematics, vol. 186, American Mathematical Society, Providence, RI, 2017.
+
+\bibitem[Roq08]{Roques2008}
+Julien Roques, \emph{Galois groups of the basic hypergeometric equations},
+  Pacific Journal of Mathematics \textbf{235} (2008), no.~2, 303--322,
+  arXiv:0709.3275.
+
+\bibitem[Sau00]{Sauloy2000}
+Jacques Sauloy, \emph{Syst{\`e}mes aux $q$-diff{\'e}rences singuliers
+  r{\'e}guliers: classification, matrice de connexion et monodromie}, Annales
+  de l'Institut Fourier (Grenoble) \textbf{50} (2000), no.~4, 1021--1071.
+
+\bibitem[Sch17]{Scholze2017}
+Peter Scholze, \emph{Canonical $q$-deformations in arithmetic geometry},
+  Annales de la Facult{\'e} des Sciences de Toulouse. Math{\'e}matiques (6)
+  \textbf{26} (2017), no.~5, 1163--1192, arXiv:1606.01796.
+
+\bibitem[Sch19]{ScholzeCondensed}
+\bysame, \emph{Lectures on condensed mathematics}, Lecture notes, University of
+  Bonn, 2019, Joint work with Dustin Clausen; available at
+  \url{https://people.mpim-bonn.mpg.de/scholze/Condensed.pdf}.
+
+\bibitem[Sch24]{ScholzeRealLL}
+\bysame, \emph{Geometrization of the real local {L}anglands correspondence},
+  Working draft, MPIM Bonn, 2024, Available at
+  \url{https://people.mpim-bonn.mpg.de/scholze/RealLocalLanglands.pdf}.
+
+\bibitem[Sch26]{ScholzeAnalytic2026}
+\bysame, \emph{Lectures on analytic geometry}, 2026, Course notes from 2019/20,
+  University of Bonn; joint work with Dustin Clausen.
+
+\bibitem[Shi20]{Shirai2020}
+Ryotaro Shirai, \emph{$q$-deformation with $(\varphi,\gamma)$-structure of the
+  de {R}ham cohomology of the {L}egendre family of elliptic curves}, 2020,
+  Version~1, 22 June 2020.
+
+\bibitem[Wag25]{Wagner2025}
+Ferdinand Wagner, \emph{$q$-{H}odge complexes over the {H}abiro ring}, 2025.
+
+\end{thebibliography}
