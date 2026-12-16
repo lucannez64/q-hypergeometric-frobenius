@@ -6,11 +6,11 @@ Companion repository for the paper **Cyclotomic Limits and Integral $q$-Frobeniu
 
 ## Contents
 
-- `paper/` — LaTeX source (`main.tex`, `orbits.tex`, `tate-comparison.tex`, `references.bib`, `main.bbl`) and compiled PDF (`main.pdf`).
-- `PaperProofs/` and `PaperProofs.lean` — Lean 4 / Mathlib (`v4.36.0`) formalization containing **408 named results across 32 modules**, verified with zero `sorry`s and standard Lean axioms only (`propext`, `Classical.choice`, `Quot.sound`).
-- `docs/lean-verification-map.md` — Theorem-by-theorem mapping between paper statements and Lean 4 declarations.
-- `docs/paper-computations.md` — Index of the 7 independent PARI/GP verification scripts (`docs/check_*.gp`).
-- `docs/rigid-lean436.patch` — Compatibility patch referenced in the verification notes.
+- `paper/`: LaTeX source (`main.tex`, `orbits.tex`, `tate-comparison.tex`, `references.bib`, `main.bbl`) and compiled PDF (`main.pdf`).
+- `PaperProofs/` and `PaperProofs.lean`: Lean 4 / Mathlib (`v4.36.0`) formalization containing **408 named results across 32 modules**, verified with zero `sorry`s and standard Lean axioms only (`propext`, `Classical.choice`, `Quot.sound`).
+- `docs/lean-verification-map.md`: Theorem-by-theorem mapping between paper statements and Lean 4 declarations.
+- `docs/paper-computations.md`: Index of the 7 independent PARI/GP verification scripts (`docs/check_*.gp`).
+- `docs/rigid-lean436.patch`: Compatibility patch referenced in the verification notes.
 
 ## Reproducing Verification
 
@@ -58,4 +58,4 @@ Portions of the literature cross-checking, computational script generation, Lean
 
 ## License
 
-MIT License — see [LICENSE](LICENSE).
+MIT License: see [LICENSE](LICENSE).

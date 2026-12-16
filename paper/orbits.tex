@@ -1,13 +1,13 @@
 \subsection{Arbitrary denominators and the forced Frobenius permutation}
 \label{sec:orbits}
 
-The four denominators in Table~\ref{tab:four-families} are exactly those for which every good prime preserves the unordered parameter pair. Indeed, factoring positive representatives shows that the good primes generate the unit group modulo $D$. It consists of the classes $\pm1$ precisely when $\varphi(D)\le2$, giving $2,3,4,6$ by the totient formula.
+The four denominators in Table~\ref{tab:four-families} are precisely those for which every good prime preserves the unordered parameter pair $\{1/D, 1-1/D\}$: factoring positive representatives shows that the good primes generate $(\Z/D\Z)^\times$, and this group equals $\{\pm 1\}$ if and only if $\varphi(D) \le 2$, i.e., $D \in \{2,3,4,6\}$.
 
-Fix $D\ge2$ and let $H=(\Z/D\Z)^\times/\{\pm1\}$. For $h\in H$ take either representative $0<h<D$ and use the parameters $h/D,1-h/D$. In \eqref{eq:An-Bn} replace the two numerator exponents by
+Fix an arbitrary denominator $D \ge 2$ and set $H = (\Z/D\Z)^\times / \{\pm 1\}$. For each class $h \in H$, choose either representative $0 < h < D$ and consider the complementary rational parameters $h/D, 1 - h/D$. Replacing the two numerator exponents in \eqref{eq:An-Bn} by
 \[
  D(j-1)+h,\qquad Dj-h
 \]
-both in the product and in the logarithmic sum. Write $F_h,G_h,Q_h,N_h$ for the resulting series and matrices, suppressing $D$. Write $f_h,g_h,J_h$ for their classical period data. All these expressions are unchanged on replacing $h$ by $D-h$. For $(m,D)=1$ put $\pi_m h=m^{-1}h$ in $H$.
+in both the product and the logarithmic sum produces the series and matrices $F_h, G_h, Q_h, N_h$ (suppressing $D$), together with their classical period counterparts $f_h, g_h, J_h$. Since replacing $h$ by $D - h$ swaps the two numerator factors, all of these expressions depend only on the class $h \in H$. For any integer $m$ coprime to $D$, we write $\pi_m h = m^{-1} h \in H$.
 
 \begin{theorem}[Orbit integrality and rigidity]\label{thm:orbit}
 Let $\xi$ have order $m>1$ prime to $D$, put $\om=\xi^D$, and let $R_{m,h}$ be the first $m$ terms of $F_h$ evaluated at $\xi$. As $s=r\xi$ with $r\uparrow1$, locally uniformly on $|x|<1$,
@@ -67,13 +67,13 @@ The recurrences defining $N_h$ use only the two numerator factors and their prod
 It is integral and invertible after inverting $d_p$. Horizontality follows from $U(q-1)K_p=K_p U(q^p-1)$ and the two fundamental matrix equations. The permutation places exactly one block in each row and column.
 \end{proof}
 
-For a fixed $p$, the orbit lengths are unbounded as $D$ varies. Given $n$, take $D=p^{n+1}+1$. For $1\le i\le n$, neither $p^i-1$ nor $p^i+1$ is divisible by $D$. The resulting systems have unbounded rank by permutation of rank-two factors. We make no irreducibility or simultaneous commutation claim.
+For a fixed prime $p$, the orbit lengths of $\pi_p$ are unbounded as $D$ varies: given $n \ge 1$, taking $D = p^{n+1} + 1$ ensures that neither $p^i - 1$ nor $p^i + 1$ is divisible by $D$ for $1 \le i \le n$. Permuting rank-two blocks along such orbits therefore produces integral horizontal $q$-Frobenius systems of arbitrarily large rank (without making any irreducibility or multi-prime commutation claim).
 
 \begin{example}[The first nontrivial orbit]
-For $D=5$ and $p=3$, the classes $1,2$ are exchanged. Already at $q=1$ one finds
+For $D = 5$ and $p = 3$, the classes $1, 2 \in H$ are exchanged by $\pi_3$. Already at $q = 1$, comparing the self-difference against the permuted difference gives
 \[
  [x^3]\bigl(J_1(x)-J_1(x^3)/3\bigr)=-2308/46875,\qquad
- [x^3]\bigl(J_1(x)-J_2(x^3)/3\bigr)=64/15625 .
+ [x^3]\bigl(J_1(x)-J_2(x^3)/3\bigr)=64/15625 ,
 \]
-Only the second value belongs to $\Z_3$. The theorem explains this difference at every order in both variables.
+of which only the second lies in $\Z_3$. Theorem~\ref{thm:orbit} explains this integrality selection at every order in both variables.
 \end{example}
