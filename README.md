@@ -4,6 +4,8 @@
 
 Companion repository for the paper **Cyclotomic Limits and Integral $q$-Frobenius for Hypergeometric Systems with Complementary Parameters** by Lucas Duchet-Annez ([ORCID 0009-0000-3038-308X](https://orcid.org/0009-0000-3038-308X)).
 
+The paper is published on Hexagon as [hexagon:2612.02939](https://hexagonmath.org/2612.02939).
+
 ## Contents
 
 - `paper/`: LaTeX source (`main.tex`, `orbits.tex`, `tate-comparison.tex`, `references.bib`, `main.bbl`) and compiled PDF (`main.pdf`).
